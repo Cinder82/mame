@@ -300,7 +300,7 @@ private:
 void kinst_state::machine_start()
 {
 	// set the fastest DRC options
-	m_maincpu->mips3drc_set_options(MIPS3DRC_FASTEST_OPTIONS);
+	m_maincpu->mips3drc_set_options(MIPS3DRC_COMPATIBLE_OPTIONS);
 
 	// configure fast RAM regions
 	m_maincpu->add_fastram(0x08000000, 0x087fffff, false, m_rambase2);
